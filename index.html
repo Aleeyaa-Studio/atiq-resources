@@ -4,68 +4,65 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Atiq Resources | Koleksi Perfume</title>
-<meta name="description" content="Atiq Resources: koleksi perfume Rasasi Hawas, Osma, Lattafa, Armaf dan Rayhaan. Order mudah melalui WhatsApp.">
-<meta name="theme-color" content="#1C1C1E">
+<meta name="description" content="Atiq Resources: koleksi perfume Timur Tengah seperti Rasasi Hawas, Lattafa, Khadlaj, Osma dan banyak lagi. Order mudah melalui WhatsApp.">
+<meta name="theme-color" content="#FBF6F1">
 <link rel="icon" href="img/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #0C0B0A;
-    --bg-2: #13110F;
-    --card: #191714;
-    --white: #F7F1E6;
-    --text: #ECE5D8;
-    --muted: #B7AE9F;
-    --gold: #C9A25E;
-    --gold-2: #E9CF98;
-    --gold-grad: linear-gradient(135deg, #F3DFA8 0%, #C9A25E 45%, #9C7633 100%);
-    --red: #E3262B;
-    --line: rgba(201,162,94,.22);
+    --bg: #FBF6F1;
+    --bg-2: #F6ECE5;
+    --paper: #FFFFFF;
+    --blush: #F3DCD3;
+    --blush-2: #FAEAE4;
+    --rose: #C0705F;
+    --rose-d: #A45A4B;
+    --ink: #3B2A25;
+    --muted: #7C6962;
+    --line: #EBDDD5;
     --wa: #25D366;
-    --radius: 18px;
-    --head: "Cormorant Garamond", Georgia, serif;
-    --brand: "Montserrat", system-ui, sans-serif;
-    --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --radius: 20px;
+    --head: "DM Serif Display", Georgia, serif;
+    --sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
-  body { font-family: var(--sans); background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  body { font-family: var(--sans); background: var(--bg); color: var(--ink); line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
   img { max-width: 100%; display: block; }
   a { color: inherit; text-decoration: none; }
   [hidden] { display: none !important; }
   .container { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 20px; }
-  .eyebrow { font-size: 12px; letter-spacing: .26em; text-transform: uppercase; color: var(--gold-2); font-weight: 600; }
-  h1, h2, h3 { font-family: var(--head); font-weight: 600; line-height: 1.08; color: var(--white); }
-  h2 { font-size: clamp(36px, 5.2vw, 56px); margin: 10px 0 14px; }
-  .eyebrow::before { content: ""; display: inline-block; width: 28px; height: 1px; background: var(--gold); vertical-align: middle; margin-right: 12px; }
-  .gold-text { background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  .lead { color: var(--muted); font-size: 17px; max-width: 560px; }
-  section { padding: 92px 0; }
+  .eyebrow { display: inline-block; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--rose); font-weight: 700; }
+  h1, h2 { font-family: var(--head); font-weight: 400; line-height: 1.08; color: var(--ink); letter-spacing: -.01em; }
+  h3 { font-family: var(--sans); font-weight: 700; line-height: 1.25; color: var(--ink); }
+  h2 { font-size: clamp(32px, 4.6vw, 48px); margin: 10px 0 12px; }
+  h1 em, h2 em { font-style: italic; color: var(--rose); }
+  .lead { color: var(--muted); font-size: 16.5px; max-width: 560px; }
+  section { padding: 88px 0; }
 
-  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 0 26px; border-radius: 999px; font-weight: 600; font-size: 14px; letter-spacing: .04em; cursor: pointer; border: 1px solid transparent; transition: transform .2s, box-shadow .2s, border-color .2s, color .2s; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 0 26px; border-radius: 999px; font: 700 14.5px var(--sans); cursor: pointer; border: 1.5px solid transparent; transition: transform .2s, box-shadow .2s, background .2s, color .2s; }
   .btn:hover { transform: translateY(-2px); }
-  .btn-gold { background: var(--gold-grad); color: #1A140B; box-shadow: 0 10px 28px rgba(201,162,94,.22); }
-  .btn-gold:hover { box-shadow: 0 14px 34px rgba(201,162,94,.38); }
-  .btn-ghost { border-color: rgba(201,162,94,.45); color: var(--gold-2); background: transparent; }
-  .btn-ghost:hover { border-color: var(--gold-2); color: var(--white); }
+  .btn-gold { background: var(--rose); color: #fff; box-shadow: 0 10px 24px rgba(192,112,95,.28); }
+  .btn-gold:hover { background: var(--rose-d); }
+  .btn-ghost { border-color: var(--ink); color: var(--ink); background: transparent; }
+  .btn-ghost:hover { background: var(--ink); color: #fff; }
   .btn-wa { background: var(--wa); color: #0B2E17; }
   .btn svg { width: 20px; height: 20px; flex-shrink: 0; }
 
   /* Navigasi */
-  header { position: sticky; top: 0; z-index: 50; background: rgba(12,11,10,.88); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
-  .nav { display: flex; align-items: center; justify-content: space-between; height: 70px; }
-  .logo { display: flex; align-items: center; gap: 12px; font-family: var(--brand); font-weight: 700; font-size: 16px; letter-spacing: .16em; color: var(--white); }
-  .logo img { width: 42px; height: 42px; border-radius: 10px; object-fit: cover; object-position: 50% 32%; transform: scale(1); }
-  .logo .mk { width: 42px; height: 42px; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); flex-shrink: 0; }
-  .logo .mk img { width: 100%; height: 100%; transform: scale(1.9); transform-origin: 50% 40%; }
+  header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+  .logo { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 16px; letter-spacing: .12em; color: var(--ink); }
+  .logo .mk { width: 42px; height: 42px; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); flex-shrink: 0; }
+  .logo .mk img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.9); transform-origin: 50% 40%; }
   .nav-links { display: flex; gap: 30px; align-items: center; list-style: none; }
-  .nav-links a:not(.btn) { font-size: 14px; color: var(--muted); transition: color .2s; }
-  .nav-links a:not(.btn):hover { color: var(--white); }
-  .nav-links .btn { min-height: 42px; padding: 0 18px; font-size: 14px; }
-  .menu-btn { display: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 12px; background: transparent; cursor: pointer; align-items: center; justify-content: center; }
-  .menu-btn span, .menu-btn span::before, .menu-btn span::after { display: block; width: 18px; height: 2px; background: var(--white); position: relative; transition: .3s; }
+  .nav-links a:not(.btn) { font-size: 14px; font-weight: 600; color: var(--ink); padding: 6px 0; border-bottom: 2px solid transparent; transition: .2s; }
+  .nav-links a:not(.btn):hover { color: var(--rose); border-color: var(--rose); }
+  .nav-links .btn { min-height: 42px; padding: 0 20px; font-size: 14px; }
+  .menu-btn { display: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 12px; background: #fff; cursor: pointer; align-items: center; justify-content: center; }
+  .menu-btn span, .menu-btn span::before, .menu-btn span::after { display: block; width: 18px; height: 2px; background: var(--ink); position: relative; transition: .3s; }
   .menu-btn span::before, .menu-btn span::after { content: ""; position: absolute; left: 0; }
   .menu-btn span::before { top: -6px; }
   .menu-btn span::after { top: 6px; }
@@ -74,149 +71,152 @@
   .menu-open .menu-btn span::after { top: 0; transform: rotate(-45deg); }
 
   /* Hero */
-  .hero { padding: 72px 0 90px; position: relative; overflow: hidden;
-    background: radial-gradient(ellipse 55% 60% at 78% 45%, rgba(201,162,94,.20), transparent 70%), radial-gradient(ellipse 45% 55% at 0% 100%, rgba(120,80,30,.22), transparent 70%), var(--bg); }
-  .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; }
-  .hero h1 { font-size: clamp(46px, 7vw, 86px); margin: 16px 0 20px; }
-  .hero h1 em { font-style: italic; background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: .06em; }
-  .hero .lead { margin-bottom: 32px; }
-  .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
-  .hero-stats { display: flex; gap: 36px; margin-top: 44px; padding-top: 26px; border-top: 1px solid var(--line); flex-wrap: wrap; }
-  .hero-stats b { display: block; font-family: var(--head); font-size: 34px; font-weight: 600; line-height: 1.2; background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero { padding: 64px 0 80px; position: relative; overflow: hidden;
+    background: radial-gradient(ellipse 50% 60% at 82% 40%, var(--blush), transparent 70%), radial-gradient(ellipse 40% 50% at 0% 100%, var(--blush-2), transparent 70%), var(--bg); }
+  .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 56px; align-items: center; }
+  .hero h1 { font-size: clamp(42px, 6.4vw, 76px); margin: 14px 0 18px; }
+  .hero .lead { margin-bottom: 30px; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .hero-stats { display: flex; gap: 14px; margin-top: 38px; flex-wrap: wrap; }
+  .hero-stats > div { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 12px 18px; }
+  .hero-stats b { display: block; font-family: var(--head); font-weight: 400; font-size: 30px; line-height: 1.1; color: var(--rose); }
   .hero-stats small { color: var(--muted); font-size: 13px; }
   .hero-visual { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  .hero-visual figure { border-radius: 200px 200px 20px 20px; overflow: hidden; border: 1px solid rgba(201,162,94,.5); background: var(--card); padding: 6px; box-shadow: 0 30px 60px rgba(0,0,0,.55); }
-  .hero-visual figure img { border-radius: 194px 194px 15px 15px; }
-  .hero-visual figure img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 3 / 4; }
+  .hero-visual figure { border-radius: 200px 200px 22px 22px; overflow: hidden; background: #fff; padding: 8px; box-shadow: 0 24px 50px rgba(59,42,37,.14); }
+  .hero-visual figure img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 3 / 4; border-radius: 192px 192px 16px 16px; }
   .hero-visual figure:nth-child(2) { margin-top: 48px; }
-  .hero-visual .tag-float { position: absolute; left: -14px; bottom: 26px; background: var(--gold-grad); color: #1A140B; font-family: var(--brand); font-weight: 700; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; padding: 10px 16px; border-radius: 999px; box-shadow: 0 16px 30px rgba(0,0,0,.4); }
+  .hero-visual .tag-float { position: absolute; left: -12px; bottom: 26px; background: #fff; color: var(--rose); font-weight: 800; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; padding: 10px 16px; border-radius: 999px; box-shadow: 0 14px 28px rgba(59,42,37,.14); }
 
-  /* Kenapa kami */
-  .about { background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 60px; align-items: center; }
-  .brand-card { border-radius: 24px; overflow: hidden; border: 1px solid var(--line); }
-  .brand-card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
-  .about p.lead + p.lead { margin-top: 14px; }
-  .features { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 28px; }
-  .feature { padding: 20px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(160deg, rgba(201,162,94,.10), rgba(201,162,94,.03)); }
-  .feature .ic { width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; background: rgba(201,162,94,.14); color: var(--gold-2); margin-bottom: 12px; }
+  /* Cara order */
+  .steps-sec { padding: 0 0 88px; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .step { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+  .step .num { width: 40px; height: 40px; border-radius: 50%; background: var(--blush); color: var(--rose-d); font-weight: 800; display: grid; place-items: center; margin-bottom: 14px; }
+  .step h3 { font-size: 18px; margin-bottom: 4px; }
+  .step p { font-size: 14.5px; color: var(--muted); }
+
+  /* Tentang */
+  .about { background: var(--bg-2); }
+  .about-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 60px; align-items: center; }
+  .brand-card { border-radius: 28px; overflow: hidden; background: #fff; padding: 10px; box-shadow: 0 24px 50px rgba(59,42,37,.12); }
+  .brand-card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 20px; }
+  .features { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 26px; }
+  .feature { padding: 20px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+  .feature .ic { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--blush-2); color: var(--rose); margin-bottom: 12px; }
   .feature .ic svg { width: 21px; height: 21px; }
-  .feature h3 { font-size: 22px; margin-bottom: 4px; }
-  .brand-card { box-shadow: 0 30px 60px rgba(0,0,0,.5); border-color: rgba(201,162,94,.4); }
+  .feature h3 { font-size: 16.5px; margin-bottom: 4px; }
   .feature p { font-size: 14px; color: var(--muted); }
 
   /* Koleksi */
-  .section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 40px; flex-wrap: wrap; }
+  .section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 34px; flex-wrap: wrap; }
   .filters { display: flex; gap: 8px; flex-wrap: wrap; }
-  .chip { min-height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--muted); font: 500 14px var(--sans); cursor: pointer; transition: .2s; }
-  .chip:hover { color: var(--white); }
-  .chip.active { background: var(--gold-grad); color: #1A140B; border-color: var(--gold); font-weight: 600; }
+  .chip { min-height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--ink); font: 600 14px var(--sans); cursor: pointer; transition: .2s; }
+  .chip:hover { border-color: var(--rose); color: var(--rose); }
+  .chip.active { background: var(--ink); color: #fff; border-color: var(--ink); }
   .products { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
-  .product { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; transition: transform .3s, border-color .3s, box-shadow .3s; }
-  .product:hover { transform: translateY(-5px); border-color: rgba(201,162,94,.5); box-shadow: 0 22px 44px rgba(0,0,0,.4); }
+  .product { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; transition: transform .3s, box-shadow .3s; }
+  .product:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(59,42,37,.12); }
   .product.hide { display: none; }
-  .product-img { position: relative; display: block; width: 100%; aspect-ratio: 3 / 4; overflow: hidden; background: #111; border: 0; padding: 0; cursor: pointer; }
-  .product-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; filter: saturate(.9) contrast(1.05); }
-  .product-img::before { content: ""; position: absolute; inset: 0; z-index: 1; box-shadow: inset 0 0 0 1px rgba(233,207,152,.12), inset 0 0 60px rgba(0,0,0,.35); pointer-events: none; }
-  .view-hint { position: absolute; right: 10px; bottom: 10px; z-index: 2; font-size: 11px; font-weight: 600; letter-spacing: .06em; color: var(--white); background: rgba(12,11,10,.7); border: 1px solid var(--line); padding: 5px 10px; border-radius: 999px; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
-  .product-title { all: unset; cursor: pointer; }
-  .product-title:focus-visible, .product-img:focus-visible { outline: 2px solid var(--gold-2); outline-offset: 2px; }
-  .for { font-size: 12px; color: var(--muted); }
+  .product-img { position: relative; display: block; width: 100%; aspect-ratio: 4 / 5; overflow: hidden; background: var(--blush-2); border: 0; padding: 0; cursor: pointer; }
+  .product-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
   .product:hover .product-img img { transform: scale(1.05); }
-  .badge { position: absolute; top: 12px; left: 12px; z-index: 2; font-family: var(--brand); font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; padding: 6px 11px; border-radius: 999px; background: var(--gold-grad); color: #1A140B; box-shadow: 0 6px 16px rgba(0,0,0,.45); }
-  .badge.inline { position: static; display: inline-block; box-shadow: none; }
-  .product-info { padding: 16px 16px 18px; display: flex; flex-direction: column; flex: 1; gap: 4px; }
-  .product-info .brand { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-2); font-weight: 600; }
-  .product-info h3 { font-size: 23px; flex: 1; }
-  .product { background: linear-gradient(180deg, #1D1A16, #141210); }
-  .product-img::after { content: ""; position: absolute; inset: auto 0 0 0; height: 35%; background: linear-gradient(transparent, rgba(12,11,10,.6)); pointer-events: none; }
+  .view-hint { position: absolute; right: 10px; bottom: 10px; z-index: 2; font-size: 11px; font-weight: 700; color: var(--ink); background: rgba(255,255,255,.9); padding: 5px 10px; border-radius: 999px; }
+  .product-title { all: unset; cursor: pointer; }
+  .product-title:focus-visible, .product-img:focus-visible { outline: 2px solid var(--rose); outline-offset: 2px; }
+  .for { font-size: 12px; color: var(--muted); }
+  .badge { position: absolute; top: 12px; left: 12px; z-index: 2; font-size: 10.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 6px 11px; border-radius: 999px; background: #fff; color: var(--rose-d); box-shadow: 0 6px 14px rgba(59,42,37,.12); }
+  .badge.inline { position: static; display: inline-block; background: var(--blush-2); box-shadow: none; }
+  .product-info { padding: 16px 16px 18px; display: flex; flex-direction: column; flex: 1; gap: 3px; }
+  .product-info .brand { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--rose); font-weight: 700; }
+  .product-info h3 { font-size: 17px; flex: 1; }
   .price-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
-  .price { font-family: var(--head); font-weight: 600; font-size: 24px; color: var(--gold-2); }
-  .price.ask { font-family: var(--sans); font-size: 14px; font-weight: 500; color: var(--muted); }
-  .price-row .btn { min-height: 40px; padding: 0 16px; font-size: 14px; }
+  .price { font-weight: 800; font-size: 19px; color: var(--ink); }
+  .price.ask { font-size: 14px; font-weight: 500; color: var(--muted); }
+  .price-row .btn { min-height: 40px; padding: 0 18px; font-size: 14px; }
 
   /* CTA */
-  .cta { padding: 0 0 92px; }
-  .cta-box { border-radius: 26px; padding: 54px 36px; text-align: center; background: radial-gradient(ellipse at top, rgba(201,162,94,.22), transparent 62%), linear-gradient(135deg, #1E1A14, #100E0C); border: 1px solid var(--line); }
+  .cta { padding: 0 0 88px; }
+  .cta-box { border-radius: 28px; padding: 54px 36px; text-align: center; background: radial-gradient(ellipse at top, #fff 0%, transparent 60%), var(--blush); }
   .cta-box h2 { margin-top: 6px; }
-  .cta-box .lead { margin: 0 auto 26px; }
+  .cta-box .lead { margin: 0 auto 26px; color: #6B5650; }
 
   /* Footer */
-  footer { padding: 48px 0 28px; border-top: 1px solid var(--line); background: #080706; }
+  footer { padding: 48px 0 28px; background: var(--ink); color: #EBDDD5; }
+  footer .logo { color: #fff; }
   .foot { display: flex; justify-content: space-between; gap: 30px; flex-wrap: wrap; }
-  .foot p, .foot a { color: var(--muted); font-size: 14px; }
+  .foot p, .foot a { color: #D9C8C0; font-size: 14px; }
   .foot p { max-width: 360px; margin-top: 12px; }
-  .foot h4 { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--gold-2); margin-bottom: 12px; }
+  .foot h4 { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--blush); margin-bottom: 12px; }
   .foot ul { list-style: none; }
   .foot li { padding: 3px 0; }
-  .foot a:hover { color: var(--white); }
-  .foot-bottom { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
-  .foot-bottom b { color: var(--white); font-weight: 600; }
+  .foot a:hover { color: #fff; }
+  .foot-bottom { margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.14); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 13px; color: #D9C8C0; }
+  .foot-bottom b { color: #fff; font-weight: 700; }
 
   .wa-float { position: fixed; right: 18px; bottom: 18px; z-index: 60; width: 58px; height: 58px; border-radius: 50%; background: var(--wa); color: #fff; display: grid; place-items: center; box-shadow: 0 12px 30px rgba(37,211,102,.4); transition: transform .2s; }
   .wa-float:hover { transform: scale(1.08); }
   .wa-float svg { width: 30px; height: 30px; }
 
   /* Borang order */
-  .order-dlg { border: 1px solid rgba(201,162,94,.4); border-radius: 22px; padding: 0; width: min(560px, calc(100% - 24px)); max-height: calc(100dvh - 24px); background: #12100E; color: var(--text); box-shadow: 0 40px 90px rgba(0,0,0,.7); margin: auto; }
-  .order-dlg::backdrop { background: rgba(0,0,0,.72); backdrop-filter: blur(3px); }
+  .order-dlg { border: 0; border-radius: 24px; padding: 0; width: min(560px, calc(100% - 24px)); max-height: calc(100dvh - 24px); background: #fff; color: var(--ink); box-shadow: 0 40px 90px rgba(59,42,37,.3); margin: auto; }
+  .order-dlg::backdrop { background: rgba(59,42,37,.45); backdrop-filter: blur(3px); }
   .order-dlg form { display: flex; flex-direction: column; max-height: calc(100dvh - 26px); }
   .dlg-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 20px 22px 14px; border-bottom: 1px solid var(--line); }
   .dlg-head h2 { font-size: 30px; margin: 0; }
-  .dlg-close { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: transparent; color: var(--white); font-size: 22px; cursor: pointer; flex-shrink: 0; }
+  .dlg-close { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: #fff; color: var(--ink); font-size: 22px; cursor: pointer; flex-shrink: 0; }
   .dlg-body { padding: 18px 22px; overflow-y: auto; display: grid; gap: 14px; }
-  .dlg-body h4 { font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: var(--gold-2); margin-top: 6px; }
+  .dlg-body h4 { font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--rose); margin-top: 6px; }
   .fld { display: grid; gap: 6px; }
-  .fld label { font-size: 13px; color: var(--muted); }
-  .fld input, .fld select, .fld textarea, .item-row select, .item-row input { width: 100%; min-height: 46px; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: #1A1815; color: var(--white); font: 15px var(--sans); }
+  .fld label { font-size: 13px; color: var(--muted); font-weight: 600; }
+  .fld input, .fld select, .fld textarea, .item-row select, .item-row input { width: 100%; min-height: 46px; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font: 15px var(--sans); }
   .fld textarea { min-height: 70px; resize: vertical; }
-  .fld input:focus, .fld select:focus, .fld textarea:focus, .item-row select:focus, .item-row input:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(201,162,94,.18); }
-  .fld input:user-invalid, .fld select:user-invalid, .fld textarea:user-invalid { border-color: #E06A5A; }
+  .fld input:focus, .fld select:focus, .fld textarea:focus, .item-row select:focus, .item-row input:focus { outline: none; border-color: var(--rose); box-shadow: 0 0 0 3px rgba(192,112,95,.18); }
+  .fld input:user-invalid, .fld select:user-invalid, .fld textarea:user-invalid { border-color: #D0473A; }
   .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
   .items { display: grid; gap: 10px; }
   .item-row { display: grid; grid-template-columns: 1fr 74px 40px; gap: 8px; align-items: center; }
-  .item-row .rm { width: 40px; height: 46px; border-radius: 12px; border: 1px solid var(--line); background: transparent; color: var(--muted); font-size: 18px; cursor: pointer; }
-  .add-item { justify-self: start; background: none; border: 1px dashed rgba(201,162,94,.5); color: var(--gold-2); border-radius: 999px; padding: 8px 16px; font: 600 13px var(--sans); cursor: pointer; }
+  .item-row .rm { width: 40px; height: 46px; border-radius: 12px; border: 1px solid var(--line); background: #fff; color: var(--muted); font-size: 18px; cursor: pointer; }
+  .add-item { justify-self: start; background: none; border: 1px dashed var(--rose); color: var(--rose); border-radius: 999px; padding: 8px 16px; font: 700 13px var(--sans); cursor: pointer; }
   .dlg-foot { padding: 14px 22px 20px; border-top: 1px solid var(--line); display: grid; gap: 10px; }
   .total { display: flex; justify-content: space-between; align-items: baseline; }
-  .total b { font-family: var(--head); font-size: 30px; color: var(--gold-2); font-weight: 600; }
+  .total b { font-size: 26px; color: var(--ink); font-weight: 800; }
   .total small { color: var(--muted); font-size: 12px; }
   .dlg-foot .btn { width: 100%; }
   .dlg-foot p { font-size: 12px; color: var(--muted); text-align: center; }
   @media (max-width: 600px) {
-    .order-dlg { width: 100%; max-width: 100%; max-height: 100dvh; height: 100dvh; border-radius: 0; border: 0; margin: 0; }
+    .order-dlg { width: 100%; max-width: 100%; max-height: 100dvh; height: 100dvh; border-radius: 0; margin: 0; }
     .order-dlg form { max-height: 100dvh; height: 100%; }
     .dlg-body { flex: 1; }
     .row2 { grid-template-columns: 1fr; }
   }
 
   /* Popup butiran produk */
-  .detail-dlg { border: 1px solid rgba(201,162,94,.4); border-radius: 24px; padding: 0; width: min(880px, calc(100% - 24px)); max-height: calc(100dvh - 24px); background: #12100E; color: var(--text); box-shadow: 0 40px 90px rgba(0,0,0,.7); margin: auto; overflow: hidden; }
-  .detail-dlg::backdrop { background: rgba(0,0,0,.75); backdrop-filter: blur(3px); }
+  .detail-dlg { border: 0; border-radius: 26px; padding: 0; width: min(880px, calc(100% - 24px)); max-height: calc(100dvh - 24px); background: #fff; color: var(--ink); box-shadow: 0 40px 90px rgba(59,42,37,.3); margin: auto; overflow: hidden; }
+  .detail-dlg::backdrop { background: rgba(59,42,37,.45); backdrop-filter: blur(3px); }
   .detail { display: grid; grid-template-columns: 1fr 1fr; max-height: calc(100dvh - 26px); }
-  .detail-img { position: relative; background: #0A0908; }
+  .detail-img { position: relative; background: var(--blush-2); }
   .detail-img img { width: 100%; height: 100%; max-height: calc(100dvh - 26px); object-fit: cover; aspect-ratio: 3 / 4; }
   .detail-body { position: relative; padding: 30px 28px 24px; display: flex; flex-direction: column; gap: 10px; overflow-y: auto; }
   .detail-body .dlg-close { position: absolute; top: 16px; right: 16px; }
-  .detail-body .brand { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--gold-2); font-weight: 600; padding-right: 48px; }
-  .detail-body h2 { font-size: clamp(32px, 4vw, 44px); margin: 0; }
-  .detail-price { font-family: var(--head); font-size: 34px; font-weight: 600; color: var(--gold-2); line-height: 1.1; }
-  .specs { list-style: none; display: grid; gap: 0; margin-top: 6px; border-top: 1px solid var(--line); }
+  .detail-body .brand { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--rose); font-weight: 700; padding-right: 48px; }
+  .detail-body h2 { font-size: clamp(30px, 4vw, 42px); margin: 0; }
+  .detail-price { font-size: 28px; font-weight: 800; color: var(--ink); line-height: 1.1; }
+  .specs { list-style: none; display: grid; margin-top: 6px; border-top: 1px solid var(--line); }
   .specs li { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
   .specs span { color: var(--muted); }
-  .specs b { color: var(--white); font-weight: 500; text-align: right; }
-  .detail-ask { font-size: 14px; color: var(--muted); padding: 14px 16px; border: 1px dashed var(--line); border-radius: 14px; margin-top: 6px; }
+  .specs b { color: var(--ink); font-weight: 600; text-align: right; }
+  .detail-ask { font-size: 14px; color: var(--muted); padding: 14px 16px; background: var(--bg); border-radius: 14px; margin-top: 6px; }
   .detail-actions { display: grid; gap: 10px; margin-top: auto; padding-top: 14px; }
   .detail-actions .btn { width: 100%; }
   .detail-nav { display: flex; justify-content: space-between; gap: 10px; margin-top: 4px; }
-  .detail-nav button { background: none; border: 0; color: var(--muted); font: 500 13px var(--sans); cursor: pointer; padding: 8px 0; }
-  .detail-nav button:hover { color: var(--white); }
+  .detail-nav button { background: none; border: 0; color: var(--muted); font: 600 13px var(--sans); cursor: pointer; padding: 8px 0; }
+  .detail-nav button:hover { color: var(--rose); }
   @media (max-width: 700px) {
-    .detail-dlg { width: 100%; max-width: 100%; height: 100dvh; max-height: 100dvh; border-radius: 0; border: 0; margin: 0; }
+    .detail-dlg { width: 100%; max-width: 100%; height: 100dvh; max-height: 100dvh; border-radius: 0; margin: 0; }
     .detail { grid-template-columns: 1fr; max-height: 100dvh; height: 100%; overflow-y: auto; }
     .detail-img img { aspect-ratio: 4 / 4; max-height: 52dvh; }
     .detail-body { overflow: visible; padding: 22px 18px 24px; }
-    .detail-body .dlg-close { position: fixed; top: 14px; right: 14px; z-index: 3; background: rgba(12,11,10,.75); }
+    .detail-body .dlg-close { position: fixed; top: 14px; right: 14px; z-index: 3; background: rgba(255,255,255,.92); }
   }
 
   .reveal { opacity: 0; transform: translateY(14px); transition: opacity .45s ease, transform .45s ease; }
@@ -231,29 +231,32 @@
   }
   @media (max-width: 760px) {
     .menu-btn { display: inline-flex; }
-    .nav-links { position: fixed; top: 70px; left: 0; right: 0; flex-direction: column; gap: 0; align-items: stretch; background: rgba(12,11,10,.98); border-bottom: 1px solid var(--line); padding: 8px 20px 20px; transform: translateY(-130%); transition: transform .35s ease; z-index: -1; }
+    .nav-links { position: fixed; top: 72px; left: 0; right: 0; flex-direction: column; gap: 0; align-items: stretch; background: #fff; border-bottom: 1px solid var(--line); padding: 8px 20px 20px; transform: translateY(-130%); transition: transform .35s ease; z-index: -1; }
     .menu-open .nav-links { transform: none; }
     .nav-links li a:not(.btn) { display: block; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 16px; }
     .nav-links li:last-child { margin-top: 16px; }
     .nav-links .btn { width: 100%; min-height: 50px; }
     .products { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .steps { grid-template-columns: 1fr; }
   }
   @media (max-width: 600px) {
     section { padding: 56px 0; }
+    .steps-sec { padding-bottom: 56px; }
     .container { padding: 0 16px; }
-    .hero { padding: 36px 0 56px; }
+    .hero { padding: 36px 0 52px; }
     .cta { padding-bottom: 56px; }
     .brand-card { max-width: 220px; }
     .about-grid { gap: 28px; }
-    .section-head { margin-bottom: 24px; }
+    .section-head { margin-bottom: 22px; }
     .view-hint { display: none; }
     .hero-actions .btn { flex: 1 1 100%; }
-    .hero-stats { gap: 22px; }
+    .hero-stats > div { flex: 1 1 0; padding: 10px 12px; }
     .hero-stats b { font-size: 24px; }
     .hero-visual .tag-float { left: 8px; }
     .features { grid-template-columns: 1fr; }
     .product-info { padding: 12px 12px 14px; }
     .product-info h3 { font-size: 15px; }
+    .price { font-size: 17px; }
     .price-row .btn { width: 100%; }
     .cta-box { padding: 42px 20px; }
   }
@@ -270,8 +273,9 @@
     <a href="#utama" class="logo"><span class="mk"><img src="img/logo.jpg" alt=""></span>ATIQ RESOURCES</a>
     <button class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false"><span></span></button>
     <ul class="nav-links" id="navLinks">
-      <li><a href="#tentang">Tentang</a></li>
       <li><a href="#koleksi">Koleksi</a></li>
+      <li><a href="#cara-order">Cara Order</a></li>
+      <li><a href="#tentang">Tentang</a></li>
       <li><a href="#" class="btn btn-gold js-wa" data-msg="Assalamualaikum Atiq Resources, saya nak tanya tentang perfume.">WhatsApp</a></li>
     </ul>
   </div>
@@ -282,23 +286,47 @@
   <div class="container hero-grid">
     <div class="reveal">
       <span class="eyebrow">Koleksi Perfume Timur Tengah</span>
-      <h1>Cari bau <em>signature</em> awak di Atiq Resources.</h1>
-      <p class="lead">Pilihan perfume daripada Rasasi Hawas, Osma, Lattafa, Armaf dan Rayhaan. Tengok koleksi, pilih yang berkenan, dan order terus melalui WhatsApp.</p>
+      <h1>Cari bau <em>signature</em> awak.</h1>
+      <p class="lead">Pilihan perfume Timur Tengah daripada Rasasi Hawas, Lattafa, Khadlaj, Osma dan banyak lagi. Tengok koleksi, pilih yang berkenan, dan order terus melalui WhatsApp.</p>
       <div class="hero-actions">
         <button type="button" class="btn btn-gold js-order">Order Sekarang</button>
         <a href="#koleksi" class="btn btn-ghost">Lihat Koleksi</a>
       </div>
       <div class="hero-stats">
         <div><b id="statCount">11</b><small>Pilihan wangian</small></div>
-        <div><b>5</b><small>Jenama</small></div>
+        <div><b id="statBrands">10</b><small>Jenama</small></div>
         <div><b>WhatsApp</b><small>Order &amp; tanya terus</small></div>
       </div>
     </div>
     <div class="hero-visual reveal" aria-hidden="true">
       <figure><img src="img/hawas-elixir.jpg" alt=""></figure>
       <figure><img src="img/lattafa-yara-candy.jpg" alt=""></figure>
-      <span class="tag-float">✦ Koleksi pilihan</span>
+      <span class="tag-float">✦ Order terus di WhatsApp</span>
     </div>
+  </div>
+</section>
+
+<section class="steps-sec" id="cara-order">
+  <div class="container">
+    <div class="steps">
+      <div class="step reveal"><span class="num">1</span><h3>Pilih perfume</h3><p>Tengok koleksi dan tekan gambar untuk lihat butiran.</p></div>
+      <div class="step reveal"><span class="num">2</span><h3>Isi borang order</h3><p>Pilih kuantiti dan isi alamat penghantaran.</p></div>
+      <div class="step reveal"><span class="num">3</span><h3>Hantar ke WhatsApp</h3><p>Admin sahkan kos pos dan cara bayaran di WhatsApp.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="koleksi">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Koleksi Kami</span>
+        <h2>Pilih <em>wangian</em> awak.</h2>
+        <p class="lead">Tekan "Order" untuk tempah terus melalui WhatsApp.</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Tapis ikut jenama"></div>
+    </div>
+    <div class="products" id="productGrid"></div>
   </div>
 </section>
 
@@ -307,12 +335,12 @@
     <div class="brand-card reveal"><img src="img/logo.jpg" alt="Logo Atiq Resources" loading="lazy"></div>
     <div class="reveal">
       <span class="eyebrow">Tentang Kami</span>
-      <h2>Perfume pilihan, layanan mesra.</h2>
+      <h2>Perfume pilihan, <em>layanan mesra.</em></h2>
       <p class="lead">Atiq Resources ialah kedai perfume yang mengumpul wangian popular dari jenama Timur Tengah. Tak pasti nak pilih yang mana? Mesej kami di WhatsApp, kami bantu cadangkan ikut citarasa awak.</p>
       <div class="features">
         <div class="feature">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></div>
-          <h3>Jenama Popular</h3><p>Rasasi Hawas, Osma, Lattafa, Armaf &amp; Rayhaan.</p>
+          <h3>Jenama Popular</h3><p>Rasasi Hawas, Lattafa, Khadlaj, Osma, La Fede dan banyak lagi.</p>
         </div>
         <div class="feature">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.8 7L4 20.5l1.5-5A8 8 0 1 1 21 12z"/></svg></div>
@@ -331,25 +359,11 @@
   </div>
 </section>
 
-<section id="koleksi">
-  <div class="container">
-    <div class="section-head reveal">
-      <div>
-        <span class="eyebrow">Koleksi Kami</span>
-        <h2>Pilih wangian awak.</h2>
-        <p class="lead">Tekan "Order" untuk tempah terus melalui WhatsApp.</p>
-      </div>
-      <div class="filters" id="filters" role="group" aria-label="Tapis ikut jenama"></div>
-    </div>
-    <div class="products" id="productGrid"></div>
-  </div>
-</section>
-
 <section class="cta">
   <div class="container">
     <div class="cta-box reveal">
       <span class="eyebrow">Tak pasti nak pilih yang mana?</span>
-      <h2>Ceritakan citarasa awak, kami cadangkan.</h2>
+      <h2>Ceritakan citarasa awak, <em>kami cadangkan.</em></h2>
       <p class="lead">Mesej kami di WhatsApp. Kami bantu pilih wangian yang paling sesuai.</p>
       <a href="#" class="btn btn-wa js-wa" data-msg="Assalamualaikum Atiq Resources, boleh bantu saya pilih perfume yang sesuai?">Chat di WhatsApp</a>
     </div>
@@ -366,7 +380,7 @@
       </div>
       <div>
         <h4>Pautan</h4>
-        <ul><li><a href="#tentang">Tentang</a></li><li><a href="#koleksi">Koleksi</a></li></ul>
+        <ul><li><a href="#koleksi">Koleksi</a></li><li><a href="#cara-order">Cara Order</a></li><li><a href="#tentang">Tentang</a></li></ul>
       </div>
       <div>
         <h4>Hubungi</h4>
@@ -461,13 +475,32 @@
     { brand: "Rasasi Hawas", name: "Hawas Malibu For Him",    img: "hawas-malibu.jpg",       price: 179, badge: "", nota: "", untuk: "Lelaki", masa: "", saiz: "" },
     { brand: "Rasasi Hawas", name: "Hawas Fire For Him",      img: "hawas-fire.jpg",         price: 179, badge: "", nota: "", untuk: "Lelaki", masa: "", saiz: "" },
     { brand: "Rasasi Hawas", name: "Hawas Gold Digger For Him", img: "hawas-gold-digger.jpg", price: 179, badge: "", nota: "", untuk: "Lelaki", masa: "", saiz: "" },
+    { brand: "Rasasi Hawas", name: "Hawas Ice For Him", img: "hawas-ice.jpg", price: null, badge: "", nota: "", untuk: "Lelaki", masa: "", saiz: "" },
+    { brand: "Rasasi Hawas", name: "Hawas Black For Him", img: "hawas-black.jpg", price: null, badge: "", nota: "", untuk: "Lelaki", masa: "", saiz: "" },
+    { brand: "Rasasi Hawas", name: "Hawas For Her", img: "hawas-for-her.jpg", price: null, badge: "", nota: "", untuk: "Wanita", masa: "", saiz: "" },
+    { brand: "Rasasi Hawas", name: "Hawas Éclat For Her", img: "hawas-eclat.jpg", price: null, badge: "", nota: "", untuk: "Wanita", masa: "", saiz: "" },
     { brand: "Osma",         name: "Osma Rouge",              img: "osma-rouge.jpg",         price: 179, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
     { brand: "Osma",         name: "Osma Noir",               img: "osma-noir.jpg",          price: 179, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
     { brand: "Osma",         name: "Osma Fruity Musk",        img: "osma-fruity-musk.jpg",   price: 179, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
     { brand: "Osma",         name: "Osma Jupiter",            img: "osma-jupiter.jpg",       price: 179, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
     { brand: "Lattafa",      name: "Yara Candy",              img: "lattafa-yara-candy.jpg", price: 119, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "Lattafa", name: "Yara", img: "lattafa-yara.jpg", price: null, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "Lattafa", name: "Yara Tous", img: "lattafa-yara-tous.jpg", price: null, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "Lattafa", name: "Ana Abiyedh", img: "lattafa-ana-abiyedh.jpg", price: null, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "Lattafa", name: "Ana Abiyedh Coral", img: "lattafa-ana-abiyedh-coral.jpg", price: null, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "Lattafa", name: "Musk Mood", img: "lattafa-musk-mood.jpg", price: null, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "Lattafa", name: "Ramz Lattafa", img: "lattafa-ramz.jpg", price: null, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
     { brand: "Armaf",        name: "9PM Night Out",           img: "armaf-night-out.jpg",    price: 189, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
-    { brand: "Rayhaan",      name: "Rayhaan",                 img: "rayhaan.jpg",            price: 139, badge: "", nota: "", untuk: "", masa: "", saiz: "" }
+    { brand: "Rayhaan",      name: "Rayhaan",                 img: "rayhaan.jpg",            price: 139, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "Khadlaj", name: "Rose Couture", img: "khadlaj-rose-couture.jpg", price: null, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "Khadlaj", name: "Sensuos Night", img: "khadlaj-sensuos-night.jpg", price: null, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "Khadlaj", name: "Nuha Vanilla Pearl", img: "khadlaj-nuha-vanilla-pearl.jpg", price: null, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "La Fede", name: "Aura Crisp Flower", img: "lafede-aura-crisp-flower.jpg", price: null, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "La Fede", name: "Aura Kiss of Rose", img: "lafede-aura-kiss-of-rose.jpg", price: null, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "Asdaaf", name: "Ameerat Al Arab", img: "asdaaf-ameerat-al-arab.jpg", price: null, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "Rave", name: "Now", img: "rave-now.jpg", price: null, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "Rave", name: "Now Women", img: "rave-now-women.jpg", price: null, badge: "", nota: "", untuk: "Wanita", masa: "", saiz: "" },
+    { brand: "Maison Alhambra", name: "Smoky", img: "alhambra-smoky.jpg", price: null, badge: "", nota: "", untuk: "", masa: "", saiz: "" }
   ];
 
   /* ===== Kod di bawah tidak perlu diubah ===== */
@@ -496,6 +529,7 @@
     </article>`;
   }).join("");
   document.getElementById("statCount").textContent = PRODUCTS.length;
+  document.getElementById("statBrands").textContent = new Set(PRODUCTS.map(p => p.brand)).size;
 
   // Butang tapis ikut jenama (dijana automatik)
   const brands = ["Semua", ...new Set(PRODUCTS.map(p => p.brand))];
