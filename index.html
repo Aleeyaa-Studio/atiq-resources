@@ -17,7 +17,7 @@
     --card: #191714;
     --white: #F7F1E6;
     --text: #ECE5D8;
-    --muted: #A69D8F;
+    --muted: #B7AE9F;
     --gold: #C9A25E;
     --gold-2: #E9CF98;
     --gold-grad: linear-gradient(135deg, #F3DFA8 0%, #C9A25E 45%, #9C7633 100%);
@@ -98,7 +98,7 @@
   .brand-card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
   .about p.lead + p.lead { margin-top: 14px; }
   .features { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 28px; }
-  .feature { padding: 20px; border: 1px solid var(--line); border-radius: var(--radius); background: rgba(201,162,94,.04); }
+  .feature { padding: 20px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(160deg, rgba(201,162,94,.10), rgba(201,162,94,.03)); }
   .feature .ic { width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; background: rgba(201,162,94,.14); color: var(--gold-2); margin-bottom: 12px; }
   .feature .ic svg { width: 21px; height: 21px; }
   .feature h3 { font-size: 22px; margin-bottom: 4px; }
@@ -115,15 +115,21 @@
   .product { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; transition: transform .3s, border-color .3s, box-shadow .3s; }
   .product:hover { transform: translateY(-5px); border-color: rgba(201,162,94,.5); box-shadow: 0 22px 44px rgba(0,0,0,.4); }
   .product.hide { display: none; }
-  .product-img { position: relative; aspect-ratio: 3 / 4; overflow: hidden; background: #111; }
-  .product-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+  .product-img { position: relative; display: block; width: 100%; aspect-ratio: 3 / 4; overflow: hidden; background: #111; border: 0; padding: 0; cursor: pointer; }
+  .product-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; filter: saturate(.9) contrast(1.05); }
+  .product-img::before { content: ""; position: absolute; inset: 0; z-index: 1; box-shadow: inset 0 0 0 1px rgba(233,207,152,.12), inset 0 0 60px rgba(0,0,0,.35); pointer-events: none; }
+  .view-hint { position: absolute; right: 10px; bottom: 10px; z-index: 2; font-size: 11px; font-weight: 600; letter-spacing: .06em; color: var(--white); background: rgba(12,11,10,.7); border: 1px solid var(--line); padding: 5px 10px; border-radius: 999px; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+  .product-title { all: unset; cursor: pointer; }
+  .product-title:focus-visible, .product-img:focus-visible { outline: 2px solid var(--gold-2); outline-offset: 2px; }
+  .for { font-size: 12px; color: var(--muted); }
   .product:hover .product-img img { transform: scale(1.05); }
-  .badge { position: absolute; top: 12px; left: 12px; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; padding: 5px 11px; border-radius: 999px; background: rgba(12,11,10,.8); color: #fff; border: 1px solid var(--line); }
+  .badge { position: absolute; top: 12px; left: 12px; z-index: 2; font-family: var(--brand); font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; padding: 6px 11px; border-radius: 999px; background: var(--gold-grad); color: #1A140B; box-shadow: 0 6px 16px rgba(0,0,0,.45); }
+  .badge.inline { position: static; display: inline-block; box-shadow: none; }
   .product-info { padding: 16px 16px 18px; display: flex; flex-direction: column; flex: 1; gap: 4px; }
   .product-info .brand { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-2); font-weight: 600; }
   .product-info h3 { font-size: 23px; flex: 1; }
   .product { background: linear-gradient(180deg, #1D1A16, #141210); }
-  .product-img::after { content: ""; position: absolute; inset: auto 0 0 0; height: 30%; background: linear-gradient(transparent, rgba(12,11,10,.55)); pointer-events: none; }
+  .product-img::after { content: ""; position: absolute; inset: auto 0 0 0; height: 35%; background: linear-gradient(transparent, rgba(12,11,10,.6)); pointer-events: none; }
   .price-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
   .price { font-family: var(--head); font-weight: 600; font-size: 24px; color: var(--gold-2); }
   .price.ask { font-family: var(--sans); font-size: 14px; font-weight: 500; color: var(--muted); }
@@ -184,7 +190,36 @@
     .row2 { grid-template-columns: 1fr; }
   }
 
-  .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
+  /* Popup butiran produk */
+  .detail-dlg { border: 1px solid rgba(201,162,94,.4); border-radius: 24px; padding: 0; width: min(880px, calc(100% - 24px)); max-height: calc(100dvh - 24px); background: #12100E; color: var(--text); box-shadow: 0 40px 90px rgba(0,0,0,.7); margin: auto; overflow: hidden; }
+  .detail-dlg::backdrop { background: rgba(0,0,0,.75); backdrop-filter: blur(3px); }
+  .detail { display: grid; grid-template-columns: 1fr 1fr; max-height: calc(100dvh - 26px); }
+  .detail-img { position: relative; background: #0A0908; }
+  .detail-img img { width: 100%; height: 100%; max-height: calc(100dvh - 26px); object-fit: cover; aspect-ratio: 3 / 4; }
+  .detail-body { position: relative; padding: 30px 28px 24px; display: flex; flex-direction: column; gap: 10px; overflow-y: auto; }
+  .detail-body .dlg-close { position: absolute; top: 16px; right: 16px; }
+  .detail-body .brand { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--gold-2); font-weight: 600; padding-right: 48px; }
+  .detail-body h2 { font-size: clamp(32px, 4vw, 44px); margin: 0; }
+  .detail-price { font-family: var(--head); font-size: 34px; font-weight: 600; color: var(--gold-2); line-height: 1.1; }
+  .specs { list-style: none; display: grid; gap: 0; margin-top: 6px; border-top: 1px solid var(--line); }
+  .specs li { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+  .specs span { color: var(--muted); }
+  .specs b { color: var(--white); font-weight: 500; text-align: right; }
+  .detail-ask { font-size: 14px; color: var(--muted); padding: 14px 16px; border: 1px dashed var(--line); border-radius: 14px; margin-top: 6px; }
+  .detail-actions { display: grid; gap: 10px; margin-top: auto; padding-top: 14px; }
+  .detail-actions .btn { width: 100%; }
+  .detail-nav { display: flex; justify-content: space-between; gap: 10px; margin-top: 4px; }
+  .detail-nav button { background: none; border: 0; color: var(--muted); font: 500 13px var(--sans); cursor: pointer; padding: 8px 0; }
+  .detail-nav button:hover { color: var(--white); }
+  @media (max-width: 700px) {
+    .detail-dlg { width: 100%; max-width: 100%; height: 100dvh; max-height: 100dvh; border-radius: 0; border: 0; margin: 0; }
+    .detail { grid-template-columns: 1fr; max-height: 100dvh; height: 100%; overflow-y: auto; }
+    .detail-img img { aspect-ratio: 4 / 4; max-height: 52dvh; }
+    .detail-body { overflow: visible; padding: 22px 18px 24px; }
+    .detail-body .dlg-close { position: fixed; top: 14px; right: 14px; z-index: 3; background: rgba(12,11,10,.75); }
+  }
+
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .45s ease, transform .45s ease; }
   .reveal.show { opacity: 1; transform: none; }
 
   @media (max-width: 980px) {
@@ -204,9 +239,14 @@
     .products { grid-template-columns: repeat(2, 1fr); gap: 14px; }
   }
   @media (max-width: 600px) {
-    section { padding: 70px 0; }
+    section { padding: 56px 0; }
     .container { padding: 0 16px; }
-    .hero { padding: 40px 0 70px; }
+    .hero { padding: 36px 0 56px; }
+    .cta { padding-bottom: 56px; }
+    .brand-card { max-width: 220px; }
+    .about-grid { gap: 28px; }
+    .section-head { margin-bottom: 24px; }
+    .view-hint { display: none; }
     .hero-actions .btn { flex: 1 1 100%; }
     .hero-stats { gap: 22px; }
     .hero-stats b { font-size: 24px; }
@@ -344,6 +384,30 @@
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.3-18.1C18.1 1.5 15.1.3 12 .3 5.5.3.3 5.5.3 12c0 2.1.5 4.1 1.6 5.9L.2 23.8l6-1.6c1.7.9 3.7 1.4 5.7 1.4 6.5 0 11.7-5.2 11.7-11.7 0-3.1-1.2-6.1-3.3-8.2z"/></svg>
 </a>
 
+<!-- Popup butiran produk -->
+<dialog class="detail-dlg" id="detailDlg" aria-labelledby="detailName">
+  <div class="detail">
+    <div class="detail-img"><img id="detailImg" src="" alt=""></div>
+    <div class="detail-body">
+      <button type="button" class="dlg-close" id="detailClose" aria-label="Tutup">×</button>
+      <span class="brand" id="detailBrand"></span>
+      <h2 id="detailName"></h2>
+      <div id="detailBadge"></div>
+      <div class="detail-price" id="detailPrice"></div>
+      <ul class="specs" id="detailSpecs"></ul>
+      <p class="detail-ask" id="detailAsk">Nak tahu bau perfume ni macam mana? Tanya kami di WhatsApp, kami terangkan dengan senang faham.</p>
+      <div class="detail-actions">
+        <button type="button" class="btn btn-gold" id="detailOrder">Order Perfume Ini</button>
+        <a href="#" class="btn btn-ghost" id="detailWa" target="_blank" rel="noopener">Tanya Pasal Bau Ini</a>
+      </div>
+      <div class="detail-nav">
+        <button type="button" id="detailPrev">‹ Sebelum</button>
+        <button type="button" id="detailNext">Seterusnya ›</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
 <!-- Borang order: data tak disimpan di mana-mana, terus dihantar sebagai mesej WhatsApp -->
 <dialog class="order-dlg" id="orderDlg" aria-labelledby="orderTitle">
   <form id="orderForm" novalidate>
@@ -386,18 +450,24 @@
   const WHATSAPP_NUMBER = "60139307238";
 
   // price: null = papar "Tanya harga". Isi nombor (contoh: 129) bila dapat harga sebenar.
+  // badge: label pada gambar, contoh "Best Seller", "Baru", "Sesuai Hadiah". Kosong = tiada label.
+  // Butiran untuk popup (kosong = tak dipaparkan). Isi HANYA dengan info sebenar daripada kedai:
+  //   nota: bau perfume (cth "Vanila, buah-buahan, kasturi")
+  //   untuk: "Lelaki" / "Wanita" / "Unisex"
+  //   masa: "Siang" / "Malam" / "Siang & malam"
+  //   saiz: cth "100ml"
   const PRODUCTS = [
-    { brand: "Rasasi Hawas", name: "Hawas Elixir",            img: "hawas-elixir.jpg",       price: 179, badge: "" },
-    { brand: "Rasasi Hawas", name: "Hawas Malibu For Him",    img: "hawas-malibu.jpg",       price: 179, badge: "" },
-    { brand: "Rasasi Hawas", name: "Hawas Fire For Him",      img: "hawas-fire.jpg",         price: 179, badge: "" },
-    { brand: "Rasasi Hawas", name: "Hawas Gold Digger For Him", img: "hawas-gold-digger.jpg", price: 179, badge: "" },
-    { brand: "Osma",         name: "Osma Rouge",              img: "osma-rouge.jpg",         price: 179, badge: "" },
-    { brand: "Osma",         name: "Osma Noir",               img: "osma-noir.jpg",          price: 179, badge: "" },
-    { brand: "Osma",         name: "Osma Fruity Musk",        img: "osma-fruity-musk.jpg",   price: 179, badge: "" },
-    { brand: "Osma",         name: "Osma Jupiter",            img: "osma-jupiter.jpg",       price: 179, badge: "" },
-    { brand: "Lattafa",      name: "Yara Candy",              img: "lattafa-yara-candy.jpg", price: 119, badge: "" },
-    { brand: "Armaf",        name: "9PM Night Out",           img: "armaf-night-out.jpg",    price: 189, badge: "" },
-    { brand: "Rayhaan",      name: "Rayhaan",                 img: "rayhaan.jpg",            price: 139, badge: "" }
+    { brand: "Rasasi Hawas", name: "Hawas Elixir",            img: "hawas-elixir.jpg",       price: 179, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "Rasasi Hawas", name: "Hawas Malibu For Him",    img: "hawas-malibu.jpg",       price: 179, badge: "", nota: "", untuk: "Lelaki", masa: "", saiz: "" },
+    { brand: "Rasasi Hawas", name: "Hawas Fire For Him",      img: "hawas-fire.jpg",         price: 179, badge: "", nota: "", untuk: "Lelaki", masa: "", saiz: "" },
+    { brand: "Rasasi Hawas", name: "Hawas Gold Digger For Him", img: "hawas-gold-digger.jpg", price: 179, badge: "", nota: "", untuk: "Lelaki", masa: "", saiz: "" },
+    { brand: "Osma",         name: "Osma Rouge",              img: "osma-rouge.jpg",         price: 179, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "Osma",         name: "Osma Noir",               img: "osma-noir.jpg",          price: 179, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "Osma",         name: "Osma Fruity Musk",        img: "osma-fruity-musk.jpg",   price: 179, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "Osma",         name: "Osma Jupiter",            img: "osma-jupiter.jpg",       price: 179, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "Lattafa",      name: "Yara Candy",              img: "lattafa-yara-candy.jpg", price: 119, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "Armaf",        name: "9PM Night Out",           img: "armaf-night-out.jpg",    price: 189, badge: "", nota: "", untuk: "", masa: "", saiz: "" },
+    { brand: "Rayhaan",      name: "Rayhaan",                 img: "rayhaan.jpg",            price: 139, badge: "", nota: "", untuk: "", masa: "", saiz: "" }
   ];
 
   /* ===== Kod di bawah tidak perlu diubah ===== */
@@ -408,14 +478,16 @@
   grid.innerHTML = PRODUCTS.map((p, idx) => {
     const priced = typeof p.price === "number";
     return `
-    <article class="product reveal" data-brand="${p.brand}">
-      <div class="product-img">
+    <article class="product" data-brand="${p.brand}" data-idx="${idx}">
+      <button type="button" class="product-img js-detail" data-idx="${idx}" aria-label="Lihat butiran ${p.name}">
         ${p.badge ? `<span class="badge">${p.badge}</span>` : ""}
         <img src="img/${p.img}" alt="Perfume ${p.name}" loading="lazy">
-      </div>
+        <span class="view-hint" aria-hidden="true">Lihat butiran</span>
+      </button>
       <div class="product-info">
         <span class="brand">${p.brand}</span>
-        <h3>${p.name}</h3>
+        <h3><button type="button" class="product-title js-detail" data-idx="${idx}">${p.name}</button></h3>
+        ${p.untuk ? `<span class="for">${p.untuk}</span>` : ""}
         <div class="price-row">
           ${priced ? `<span class="price">${rm(p.price)}</span>` : `<span class="price ask">Tanya harga</span>`}
           <button type="button" class="btn btn-gold js-order" data-idx="${idx}">Order</button>
@@ -522,6 +594,48 @@
       f.nota.trim() ? "\nCatatan: " + f.nota.trim() : ""
     ].join("\n").trim();
     window.open(waLink(msg), "_blank", "noopener");
+  });
+
+  // ===== Popup butiran produk =====
+  const det = document.getElementById("detailDlg");
+  let detIdx = 0;
+  const $ = (id) => document.getElementById(id);
+  function showDetail(idx) {
+    const p = PRODUCTS[idx];
+    detIdx = idx;
+    $("detailImg").src = "img/" + p.img;
+    $("detailImg").alt = "Perfume " + p.name;
+    $("detailBrand").textContent = p.brand;
+    $("detailName").textContent = p.name;
+    $("detailBadge").innerHTML = p.badge ? `<span class="badge inline">${esc(p.badge)}</span>` : "";
+    $("detailPrice").textContent = typeof p.price === "number" ? rm(p.price) : "Tanya harga";
+    const specs = [["Nota bau", p.nota], ["Sesuai untuk", p.untuk], ["Masa sesuai", p.masa], ["Saiz", p.saiz]].filter(s => s[1]);
+    $("detailSpecs").innerHTML = specs.map(([k, v]) => `<li><span>${k}</span><b>${esc(v)}</b></li>`).join("");
+    $("detailSpecs").hidden = !specs.length;
+    $("detailAsk").hidden = !!p.nota;
+    $("detailWa").href = waLink("Assalamualaikum Atiq Resources, saya nak tahu lebih pasal " + p.name + ". Bau dia macam mana?");
+    if (!det.open) det.showModal();
+    det.querySelector(".detail-body").scrollTop = 0;
+    det.querySelector(".detail").scrollTop = 0;
+  }
+  // Sebelum/Seterusnya ikut produk yang sedang dipaparkan (selepas tapis jenama)
+  function stepDetail(dir) {
+    const shown = [...document.querySelectorAll(".product:not(.hide)")].map(c => +c.dataset.idx);
+    const pos = shown.indexOf(detIdx);
+    showDetail(shown[(pos + dir + shown.length) % shown.length]);
+  }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest(".js-detail");
+    if (b) showDetail(+b.dataset.idx);
+  });
+  $("detailClose").addEventListener("click", () => det.close());
+  det.addEventListener("click", (e) => { if (e.target === det) det.close(); });
+  $("detailPrev").addEventListener("click", () => stepDetail(-1));
+  $("detailNext").addEventListener("click", () => stepDetail(1));
+  $("detailOrder").addEventListener("click", () => { det.close(); openOrder(detIdx); });
+  det.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowLeft") stepDetail(-1);
+    if (e.key === "ArrowRight") stepDetail(1);
   });
 
   const header = document.getElementById("header");
