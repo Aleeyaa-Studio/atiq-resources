@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ms">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Atiq Resources | Koleksi Perfume</title>
-<meta name="description" content="Atiq Resources: koleksi perfume Timur Tengah seperti Rasasi Hawas, Lattafa, Khadlaj, Osma dan banyak lagi. Order mudah melalui WhatsApp.">
+<title>Atiq Resources | Middle Eastern Fragrances</title>
+<meta name="description" content="Atiq Resources, Batang Kali: Middle Eastern fragrances from Rasasi, Lattafa, Khadlaj, Osma and more. Order easily on WhatsApp.">
 <meta name="theme-color" content="#FBF6F1">
 <link rel="icon" href="img/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -351,28 +351,37 @@
     .sig { padding: 56px 0 8px; }
     .announce { font-size: 10px; letter-spacing: .1em; }
   }
+
+  /* ===== Teks English: tambahan kecil ===== */
+  @media (min-width: 420px) { .hero h1 em { white-space: nowrap; } }
+  .steps-sec { padding: 88px 0 0; }
+  .steps-head { margin-bottom: 26px; }
+  .ask-link { display: block; text-align: center; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink); padding: 4px 0; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--line); }
+  .ask-link:hover { color: var(--rose); text-decoration-color: currentColor; }
+  .price-row { gap: 8px; }
+  @media (max-width: 600px) { .steps-sec { padding: 56px 0 0; } }
 </style>
 </head>
 <body>
 
-<div class="announce">Order terus melalui WhatsApp &nbsp;·&nbsp; Pilih perfume, isi borang, kami uruskan</div>
+<div class="announce">Order easily on WhatsApp &nbsp;·&nbsp; Tell us what you like, we’ll help you choose</div>
 <header id="header">
   <div class="container nav">
     <div class="nav-side">
-      <a href="#lokasi" class="side-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Lokasi kedai</a>
+      <a href="#lokasi" class="side-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Visit the store</a>
     </div>
-    <a href="#utama" class="logo" aria-label="Atiq Resources">Atiq Resources<small>Perfume untuk setiap cerita</small></a>
+    <a href="#utama" class="logo" aria-label="Atiq Resources">Atiq Resources<small>Middle Eastern Fragrances</small></a>
     <div class="nav-side right">
       <a href="#" class="icon-btn js-wa" data-msg="Assalamualaikum Atiq Resources, saya nak tanya tentang perfume." aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.7-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
-      <button class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false"><span></span></button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span></button>
     </div>
   </div>
   <div class="nav-row">
     <ul class="nav-links" id="navLinks">
-      <li><a href="#koleksi">Koleksi</a></li>
-      <li><a href="#cara-order">Cara Order</a></li>
-      <li><a href="#tentang">Tentang</a></li>
-      <li><a href="#lokasi">Lokasi</a></li>
+      <li><a href="#koleksi">Collection</a></li>
+      <li><a href="#cara-order">How to Order</a></li>
+      <li><a href="#tentang">About</a></li>
+      <li><a href="#lokasi">Visit Us</a></li>
       <li class="wa-li"><a href="#" class="btn btn-gold js-wa" data-msg="Assalamualaikum Atiq Resources, saya nak tanya tentang perfume.">WhatsApp</a></li>
     </ul>
   </div>
@@ -382,12 +391,12 @@
 <section class="hero" id="utama">
   <div class="container hero-grid">
     <div class="reveal">
-      <span class="eyebrow">Koleksi perfume Timur Tengah</span>
-      <h1>Wangian lembut.<br>Kesan yang <em>kekal.</em></h1>
-      <p class="lead">Pilihan Rasasi Hawas, Lattafa, Khadlaj, Osma dan banyak lagi. Pilih yang berkenan, tekan order, dan siapkan terus melalui WhatsApp.</p>
+      <span class="eyebrow">Middle Eastern Fragrances</span>
+      <h1>Find a scent<br>that <em>feels like you.</em></h1>
+      <p class="lead">Fresh and clean, sweet and playful, or warm and woody? Explore fragrances from Rasasi, Lattafa, Khadlaj, Osma and more. Tell us what you usually wear, and we’ll help you find something you’ll love.</p>
       <div class="hero-actions">
-        <a href="#koleksi" class="btn btn-gold">Tengok koleksi &rarr;</a>
-        <button type="button" class="btn btn-ghost js-order">Order sekarang</button>
+        <a href="#koleksi" class="btn btn-gold">Explore the Collection &rarr;</a>
+        <a href="#" class="btn btn-ghost js-wa" data-msg="Assalamualaikum Atiq Resources, boleh bantu saya pilih perfume? Biasanya saya pakai: ">Help Me Choose</a>
       </div>
     </div>
     <div class="hero-visual reveal" aria-hidden="true">
@@ -397,24 +406,15 @@
   </div>
 </section>
 
-<section class="sig">
-  <div class="container reveal">
-    <span class="eyebrow">Perfume untuk setiap cerita</span>
-    <h2>Cari bau <em>signature</em> awak.</h2>
-    <p class="lead">Daripada floral yang segar hingga kayu yang pekat, pilih wangian yang sesuai dengan mood dan gaya awak.</p>
-    <a href="#koleksi" class="btn btn-ghost">Layari semua wangian</a>
-  </div>
-</section>
-
 <section id="koleksi">
   <div class="container">
     <div class="section-head reveal">
       <div>
-        <span class="eyebrow">Koleksi Kami</span>
-        <h2>Pilih <em>wangian</em> awak.</h2>
-        <p class="lead">Tekan "Order" untuk tempah terus melalui WhatsApp.</p>
+        <span class="eyebrow">The Collection</span>
+        <h2>What are you <em>in the mood for?</em></h2>
+        <p class="lead">Browse by brand and tap any perfume for a closer look. If something catches your eye, ask us what it smells like.</p>
       </div>
-      <div class="filters" id="filters" role="group" aria-label="Tapis ikut jenama"></div>
+      <div class="filters" id="filters" role="group" aria-label="Filter by brand"></div>
     </div>
     <div class="products" id="productGrid"></div>
   </div>
@@ -422,10 +422,14 @@
 
 <section class="steps-sec" id="cara-order">
   <div class="container">
+    <div class="steps-head reveal">
+      <span class="eyebrow">How to Order</span>
+      <h2>Found one <em>you like?</em></h2>
+    </div>
     <div class="steps">
-      <div class="step reveal"><span class="num">1</span><h3>Pilih perfume</h3><p>Tengok koleksi dan tekan gambar untuk lihat butiran.</p></div>
-      <div class="step reveal"><span class="num">2</span><h3>Isi borang order</h3><p>Pilih kuantiti dan isi alamat penghantaran.</p></div>
-      <div class="step reveal"><span class="num">3</span><h3>Hantar ke WhatsApp</h3><p>Admin sahkan kos pos dan cara bayaran di WhatsApp.</p></div>
+      <div class="step reveal"><span class="num">1</span><h3>Pick your perfume</h3><p>Open any product and choose the quantity.</p></div>
+      <div class="step reveal"><span class="num">2</span><h3>Fill in your details</h3><p>Add your delivery address and any other perfumes you’d like.</p></div>
+      <div class="step reveal"><span class="num">3</span><h3>Send your order on WhatsApp</h3><p>We’ll confirm the shipping cost and payment details in chat.</p></div>
     </div>
   </div>
 </section>
@@ -434,25 +438,25 @@
   <div class="container about-grid">
     <div class="brand-card reveal"><img src="img/logo.jpg" alt="Logo Atiq Resources" loading="lazy"></div>
     <div class="reveal">
-      <span class="eyebrow">Tentang Kami</span>
-      <h2>Perfume pilihan, <em>layanan mesra.</em></h2>
-      <p class="lead">Atiq Resources ialah kedai perfume yang mengumpul wangian popular dari jenama Timur Tengah. Tak pasti nak pilih yang mana? Mesej kami di WhatsApp, kami bantu cadangkan ikut citarasa awak.</p>
+      <span class="eyebrow">About Us</span>
+      <h2>Curated scents, <em>friendly help.</em></h2>
+      <p class="lead">Atiq Resources brings together popular fragrances from Middle Eastern brands. Not sure where to start? Message us on WhatsApp and we’ll suggest scents based on what you like.</p>
       <div class="features">
         <div class="feature">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></div>
-          <h3>Jenama Popular</h3><p>Rasasi Hawas, Lattafa, Khadlaj, Osma, La Fede dan banyak lagi.</p>
+          <h3>Popular Brands</h3><p>Rasasi Hawas, Lattafa, Khadlaj, Osma, La Fede and more.</p>
         </div>
         <div class="feature">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.8 7L4 20.5l1.5-5A8 8 0 1 1 21 12z"/></svg></div>
-          <h3>Order Mudah</h3><p>Tekan butang, mesej siap ditulis dengan nama perfume.</p>
+          <h3>Easy Ordering</h3><p>Tap a button and your WhatsApp message is ready with the perfume name.</p>
         </div>
         <div class="feature">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></div>
-          <h3>Bantu Pilih</h3><p>Ceritakan bau yang awak suka, kami cadangkan.</p>
+          <h3>Help Choosing</h3><p>Tell us a scent you love and we’ll suggest a few.</p>
         </div>
         <div class="feature">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v8H4v-8M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg></div>
-          <h3>Sesuai Dihadiahkan</h3><p>Botol cantik, sesuai untuk hadiah orang tersayang.</p>
+          <h3>Great for Gifting</h3><p>Beautiful bottles, perfect as a gift for someone special.</p>
         </div>
       </div>
     </div>
@@ -462,25 +466,25 @@
 <section class="loc" id="lokasi">
   <div class="container loc-grid">
     <div class="reveal">
-      <span class="eyebrow">Lokasi Kedai</span>
-      <h2>Jom singgah <em>kedai kami.</em></h2>
-      <p class="lead">Atiq Resources, Batang Kali, Selangor. Tekan butang di bawah untuk buka arah ke kedai di Google Maps.</p>
+      <span class="eyebrow">Visit the Store</span>
+      <h2>Want to try it <em>in person?</em></h2>
+      <p class="lead">Drop by Atiq Resources in Batang Kali, Selangor, and try a few scents before you decide.</p>
       <div class="loc-actions">
-        <a href="https://share.google/YrLS6Chw4nNuSAtad" class="btn btn-gold" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Arah ke kedai</a>
-        <a href="#" class="btn btn-ghost js-wa" data-msg="Assalamualaikum Atiq Resources, saya nak datang ke kedai.">WhatsApp 018-667 5499</a>
+        <a href="https://share.google/YrLS6Chw4nNuSAtad" class="btn btn-gold" target="_blank" rel="noopener">Get Directions &rarr;</a>
+        <a href="#" class="btn btn-ghost js-wa" data-msg="Assalamualaikum Atiq Resources, saya nak datang ke kedai.">WhatsApp Us</a>
       </div>
     </div>
-    <div class="map reveal"><iframe src="https://www.google.com/maps?q=Atiq+Resources+Kedai+Perfume+Batang+Kali&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Peta lokasi Atiq Resources"></iframe></div>
+    <div class="map reveal"><iframe src="https://www.google.com/maps?q=Atiq+Resources+Kedai+Perfume+Batang+Kali&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to Atiq Resources"></iframe></div>
   </div>
 </section>
 
 <section class="cta">
   <div class="container">
     <div class="cta-box reveal">
-      <span class="eyebrow">Tak pasti nak pilih yang mana?</span>
-      <h2>Ceritakan citarasa awak, <em>kami cadangkan.</em></h2>
-      <p class="lead">Mesej kami di WhatsApp. Kami bantu pilih wangian yang paling sesuai.</p>
-      <a href="#" class="btn btn-wa js-wa" data-msg="Assalamualaikum Atiq Resources, boleh bantu saya pilih perfume yang sesuai?">Chat di WhatsApp</a>
+      <span class="eyebrow">Not sure yet?</span>
+      <h2>Tell us what you like. <em>We’ll narrow it down.</em></h2>
+      <p class="lead">Share a scent you already love or the budget you have in mind. We’ll suggest a few options for you to compare.</p>
+      <a href="#" class="btn btn-wa js-wa" data-msg="Assalamualaikum Atiq Resources, boleh bantu saya pilih perfume? Biasanya saya pakai: ">Chat with Us on WhatsApp</a>
     </div>
   </div>
 </section>
@@ -491,25 +495,25 @@
     <div class="foot">
       <div>
         <a href="#utama" class="logo"><span class="mk"><img src="img/logo.jpg" alt=""></span>ATIQ RESOURCES</a>
-        <p>Koleksi perfume Timur Tengah pilihan. Order mudah melalui WhatsApp.</p>
+        <p>Middle Eastern fragrances in Batang Kali, Selangor. Order easily on WhatsApp.</p>
       </div>
       <div>
-        <h4>Pautan</h4>
-        <ul><li><a href="#koleksi">Koleksi</a></li><li><a href="#cara-order">Cara Order</a></li><li><a href="#tentang">Tentang</a></li><li><a href="#lokasi">Lokasi</a></li></ul>
+        <h4>Explore</h4>
+        <ul><li><a href="#koleksi">Collection</a></li><li><a href="#cara-order">How to Order</a></li><li><a href="#tentang">About</a></li><li><a href="#lokasi">Visit Us</a></li></ul>
       </div>
       <div>
-        <h4>Hubungi</h4>
-        <ul><li><a href="#" class="js-wa" data-msg="Assalamualaikum Atiq Resources.">WhatsApp: 018-667 5499</a></li><li><a href="https://share.google/YrLS6Chw4nNuSAtad" target="_blank" rel="noopener">Arah ke kedai</a></li></ul>
+        <h4>Contact</h4>
+        <ul><li><a href="#" class="js-wa" data-msg="Assalamualaikum Atiq Resources.">WhatsApp: 018-667 5499</a></li><li><a href="https://share.google/YrLS6Chw4nNuSAtad" target="_blank" rel="noopener">Get directions</a></li></ul>
       </div>
     </div>
     <div class="foot-bottom">
       <span>© <span id="year"></span> Atiq Resources.</span>
-      <span>Website oleh <b>Ayiyaaaa Studio</b></span>
+      <span>Website by <b>Ayiyaaaa Studio</b></span>
     </div>
   </div>
 </footer>
 
-<a href="#" class="wa-float js-wa" data-msg="Assalamualaikum Atiq Resources, saya nak tanya tentang perfume." aria-label="Chat di WhatsApp">
+<a href="#" class="wa-float js-wa" data-msg="Assalamualaikum Atiq Resources, saya nak tanya tentang perfume." aria-label="Chat on WhatsApp">
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.3-18.1C18.1 1.5 15.1.3 12 .3 5.5.3.3 5.5.3 12c0 2.1.5 4.1 1.6 5.9L.2 23.8l6-1.6c1.7.9 3.7 1.4 5.7 1.4 6.5 0 11.7-5.2 11.7-11.7 0-3.1-1.2-6.1-3.3-8.2z"/></svg>
 </a>
 
@@ -518,20 +522,20 @@
   <div class="detail">
     <div class="detail-img"><img id="detailImg" src="" alt=""></div>
     <div class="detail-body">
-      <button type="button" class="dlg-close" id="detailClose" aria-label="Tutup">×</button>
+      <button type="button" class="dlg-close" id="detailClose" aria-label="Close">×</button>
       <span class="brand" id="detailBrand"></span>
       <h2 id="detailName"></h2>
       <div id="detailBadge"></div>
       <div class="detail-price" id="detailPrice"></div>
       <ul class="specs" id="detailSpecs"></ul>
-      <p class="detail-ask" id="detailAsk">Nak tahu bau perfume ni macam mana? Tanya kami di WhatsApp, kami terangkan dengan senang faham.</p>
+      <p class="detail-ask" id="detailAsk">Curious how this one smells? Ask us on WhatsApp and we’ll describe it for you.</p>
       <div class="detail-actions">
-        <button type="button" class="btn btn-gold" id="detailOrder">Order Perfume Ini</button>
-        <a href="#" class="btn btn-ghost" id="detailWa" target="_blank" rel="noopener">Tanya Pasal Bau Ini</a>
+        <button type="button" class="btn btn-gold" id="detailOrder">Order on WhatsApp</button>
+        <a href="#" class="btn btn-ghost" id="detailWa" target="_blank" rel="noopener">Ask About This Scent</a>
       </div>
       <div class="detail-nav">
-        <button type="button" id="detailPrev">‹ Sebelum</button>
-        <button type="button" id="detailNext">Seterusnya ›</button>
+        <button type="button" id="detailPrev">‹ Previous</button>
+        <button type="button" id="detailNext">Next ›</button>
       </div>
     </div>
   </div>
@@ -621,25 +625,28 @@
   /* ===== Kod di bawah tidak perlu diubah ===== */
   const waLink = (msg) => "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg);
   const rm = (n) => "RM" + n.toLocaleString("ms-MY");
+  const forLabel = (u) => ({ Lelaki: "For him", Wanita: "For her", Unisex: "Unisex" })[u] || u;
+  const askMsg = (p) => "Assalamualaikum Atiq Resources, saya nak tahu lebih pasal " + p.name + ". Bau dia macam mana?";
 
   const grid = document.getElementById("productGrid");
   grid.innerHTML = PRODUCTS.map((p, idx) => {
     const priced = typeof p.price === "number";
     return `
     <article class="product" data-brand="${p.brand}" data-idx="${idx}">
-      <button type="button" class="product-img js-detail" data-idx="${idx}" aria-label="Lihat butiran ${p.name}">
+      <button type="button" class="product-img js-detail" data-idx="${idx}" aria-label="View details of ${p.name}">
         ${p.badge ? `<span class="badge">${p.badge}</span>` : ""}
-        <img src="img/${p.img}" alt="Perfume ${p.name}" loading="lazy">
-        <span class="view-hint" aria-hidden="true">Lihat butiran</span>
+        <img src="img/${p.img}" alt="${p.name} perfume" loading="lazy">
+        <span class="view-hint" aria-hidden="true">View details</span>
       </button>
-      <button type="button" class="fav" data-name="${p.name}" aria-pressed="false" aria-label="Simpan ${p.name}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.7a4.3 4.3 0 0 1 7.5 2.6c0 5.6-7.5 10.2-7.5 10.2z"/></svg></button>
+      <button type="button" class="fav" data-name="${p.name}" aria-pressed="false" aria-label="Save ${p.name}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.7a4.3 4.3 0 0 1 7.5 2.6c0 5.6-7.5 10.2-7.5 10.2z"/></svg></button>
       <div class="product-info">
         <span class="brand">${p.brand}</span>
         <h3><button type="button" class="product-title js-detail" data-idx="${idx}">${p.name}</button></h3>
-        ${p.untuk ? `<span class="for">${p.untuk}</span>` : ""}
+        ${p.untuk ? `<span class="for">${forLabel(p.untuk)}</span>` : ""}
         <div class="price-row">
-          ${priced ? `<span class="price">${rm(p.price)}</span>` : `<span class="price ask">Tanya harga</span>`}
-          <button type="button" class="btn btn-gold js-order" data-idx="${idx}">Order</button>
+          ${priced ? `<span class="price">${rm(p.price)}</span>` : `<span class="price ask">Ask for price</span>`}
+          <button type="button" class="btn btn-gold js-order" data-idx="${idx}">Order on WhatsApp</button>
+          <a class="ask-link" href="${waLink(askMsg(p))}" target="_blank" rel="noopener">Ask About This Scent</a>
         </div>
       </div>
     </article>`;
@@ -663,7 +670,7 @@
   });
 
   // Butang tapis ikut jenama (dijana automatik)
-  const brands = ["Semua", ...new Set(PRODUCTS.map(p => p.brand))];
+  const brands = ["All", ...new Set(PRODUCTS.map(p => p.brand))];
   const filters = document.getElementById("filters");
   filters.innerHTML = brands.map((b, i) => `<button class="chip${i === 0 ? " active" : ""}" data-filter="${b}">${b}</button>`).join("");
   filters.addEventListener("click", (e) => {
@@ -671,7 +678,7 @@
     if (!btn) return;
     filters.querySelectorAll(".chip").forEach(c => c.classList.toggle("active", c === btn));
     const f = btn.dataset.filter;
-    document.querySelectorAll(".product").forEach(card => card.classList.toggle("hide", f !== "Semua" && card.dataset.brand !== f));
+    document.querySelectorAll(".product").forEach(card => card.classList.toggle("hide", f !== "All" && card.dataset.brand !== f));
   });
 
   document.querySelectorAll(".js-wa").forEach(a => {
@@ -773,12 +780,12 @@
     $("detailBrand").textContent = p.brand;
     $("detailName").textContent = p.name;
     $("detailBadge").innerHTML = p.badge ? `<span class="badge inline">${esc(p.badge)}</span>` : "";
-    $("detailPrice").textContent = typeof p.price === "number" ? rm(p.price) : "Tanya harga";
-    const specs = [["Nota bau", p.nota], ["Sesuai untuk", p.untuk], ["Masa sesuai", p.masa], ["Saiz", p.saiz]].filter(s => s[1]);
+    $("detailPrice").textContent = typeof p.price === "number" ? rm(p.price) : "Ask for price";
+    const specs = [["Scent notes", p.nota], ["Best for", p.untuk && forLabel(p.untuk)], ["Wear it", p.masa], ["Size", p.saiz]].filter(s => s[1]);
     $("detailSpecs").innerHTML = specs.map(([k, v]) => `<li><span>${k}</span><b>${esc(v)}</b></li>`).join("");
     $("detailSpecs").hidden = !specs.length;
     $("detailAsk").hidden = !!p.nota;
-    $("detailWa").href = waLink("Assalamualaikum Atiq Resources, saya nak tahu lebih pasal " + p.name + ". Bau dia macam mana?");
+    $("detailWa").href = waLink(askMsg(p));
     if (!det.open) det.showModal();
     det.querySelector(".detail-body").scrollTop = 0;
     det.querySelector(".detail").scrollTop = 0;
@@ -808,7 +815,7 @@
   menuBtn.addEventListener("click", () => {
     const open = header.classList.toggle("menu-open");
     menuBtn.setAttribute("aria-expanded", open);
-    menuBtn.setAttribute("aria-label", open ? "Tutup menu" : "Buka menu");
+    menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
   });
   document.querySelectorAll("#navLinks a").forEach(a => a.addEventListener("click", () => {
     header.classList.remove("menu-open");
