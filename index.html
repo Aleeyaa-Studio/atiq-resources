@@ -136,6 +136,10 @@
 
   /* CTA */
   .cta { padding: 0 0 88px; }
+  .loc-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 50px; align-items: center; }
+  .loc-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+  .map { border-radius: 24px; overflow: hidden; border: 1px solid var(--line); background: var(--blush); aspect-ratio: 4 / 3; box-shadow: 0 18px 40px -22px rgba(59,42,37,.35); }
+  .map iframe { display: block; width: 100%; height: 100%; border: 0; }
   .cta-box { border-radius: 28px; padding: 54px 36px; text-align: center; background: radial-gradient(ellipse at top, #fff 0%, transparent 60%), var(--blush); }
   .cta-box h2 { margin-top: 6px; }
   .cta-box .lead { margin: 0 auto 26px; color: #6B5650; }
@@ -223,6 +227,7 @@
   .reveal.show { opacity: 1; transform: none; }
 
   @media (max-width: 980px) {
+    .loc-grid { grid-template-columns: 1fr; gap: 30px; }
     .hero-grid, .about-grid { grid-template-columns: 1fr; }
     .hero-visual { max-width: 520px; }
     .about-grid { gap: 36px; }
@@ -260,6 +265,7 @@
     .price { font-size: 17px; }
     .price-row .btn { width: 100%; }
     .cta-box { padding: 42px 20px; }
+    .loc-actions .btn { flex: 1 1 100%; }
   }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -277,6 +283,7 @@
       <li><a href="#koleksi">Koleksi</a></li>
       <li><a href="#cara-order">Cara Order</a></li>
       <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#lokasi">Lokasi</a></li>
       <li><a href="#" class="btn btn-gold js-wa" data-msg="Assalamualaikum Atiq Resources, saya nak tanya tentang perfume.">WhatsApp</a></li>
     </ul>
   </div>
@@ -360,6 +367,21 @@
   </div>
 </section>
 
+<section class="loc" id="lokasi">
+  <div class="container loc-grid">
+    <div class="reveal">
+      <span class="eyebrow">Lokasi Kedai</span>
+      <h2>Jom singgah <em>kedai kami.</em></h2>
+      <p class="lead">Atiq Resources, Batang Kali, Selangor. Tekan butang di bawah untuk buka arah ke kedai di Google Maps.</p>
+      <div class="loc-actions">
+        <a href="https://share.google/YrLS6Chw4nNuSAtad" class="btn btn-gold" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Arah ke kedai</a>
+        <a href="#" class="btn btn-ghost js-wa" data-msg="Assalamualaikum Atiq Resources, saya nak datang ke kedai.">WhatsApp 018-667 5499</a>
+      </div>
+    </div>
+    <div class="map reveal"><iframe src="https://www.google.com/maps?q=Atiq+Resources+Kedai+Perfume+Batang+Kali&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Peta lokasi Atiq Resources"></iframe></div>
+  </div>
+</section>
+
 <section class="cta">
   <div class="container">
     <div class="cta-box reveal">
@@ -381,11 +403,11 @@
       </div>
       <div>
         <h4>Pautan</h4>
-        <ul><li><a href="#koleksi">Koleksi</a></li><li><a href="#cara-order">Cara Order</a></li><li><a href="#tentang">Tentang</a></li></ul>
+        <ul><li><a href="#koleksi">Koleksi</a></li><li><a href="#cara-order">Cara Order</a></li><li><a href="#tentang">Tentang</a></li><li><a href="#lokasi">Lokasi</a></li></ul>
       </div>
       <div>
         <h4>Hubungi</h4>
-        <ul><li><a href="#" class="js-wa" data-msg="Assalamualaikum Atiq Resources.">WhatsApp</a></li></ul>
+        <ul><li><a href="#" class="js-wa" data-msg="Assalamualaikum Atiq Resources.">WhatsApp: 018-667 5499</a></li><li><a href="https://share.google/YrLS6Chw4nNuSAtad" target="_blank" rel="noopener">Arah ke kedai</a></li></ul>
       </div>
     </div>
     <div class="foot-bottom">
@@ -461,8 +483,8 @@
 
 <script>
   /* ===== TETAPAN: tukar di sini sahaja ===== */
-  // DEMO: buat sementara guna nombor Ayiyaaaa Studio. Tukar ke nombor makcik bila dapat.
-  const WHATSAPP_NUMBER = "60139307238";
+  // Nombor WhatsApp kedai (018-667 5499)
+  const WHATSAPP_NUMBER = "60186675499";
 
   // price: null = papar "Tanya harga". Isi nombor (contoh: 129) bila dapat harga sebenar.
   // badge: label pada gambar, contoh "Best Seller", "Baru", "Sesuai Hadiah". Kosong = tiada label.
