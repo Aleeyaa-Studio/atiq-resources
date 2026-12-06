@@ -361,8 +361,10 @@
   .price-row { gap: 8px; }
   @media (max-width: 600px) { .steps-sec { padding: 56px 0 0; } }
 /* tutup order sementara: buang class="tutup" pada <html> untuk buka semula */
-.tutup .js-wa,.tutup .js-order,.tutup #detailOrder,.tutup #detailWa,.tutup .ask-link,.tutup .wa-li{display:none!important}
+.tutup .js-wa,.tutup #detailWa,.tutup .ask-link,.tutup .wa-li{display:none!important}
 .nota-tutup{display:none}
+.pratonton{display:none;white-space:pre-wrap;font:13px/1.5 ui-monospace,monospace;background:rgba(0,0,0,.05);border-radius:10px;padding:12px;margin:12px 0 0;text-align:left}
+.pratonton.on{display:block}
 .tutup .nota-tutup{display:inline-block;padding:12px 20px;border:1px dashed currentColor;border-radius:999px;font-weight:600}
 </style>
 </head>
@@ -577,6 +579,7 @@
     <div class="dlg-foot">
       <div class="total"><span>Jumlah <small>(belum termasuk pos)</small></span><b id="total">RM0</b></div>
       <button type="submit" class="btn btn-wa">Hantar Order ke WhatsApp</button>
+      <pre class="pratonton" id="pratonton" role="status"></pre>
       <p>Admin akan sahkan kos pos &amp; cara bayaran di WhatsApp.</p>
     </div>
   </form>
@@ -734,7 +737,6 @@
   document.getElementById("addItem").addEventListener("click", () => addRow(0));
 
   function openOrder(idx) {
-    if (document.documentElement.classList.contains("tutup")) return;
     itemsBox.innerHTML = "";
     addRow(Number.isInteger(idx) ? idx : 0);
     dlg.showModal();
@@ -771,7 +773,12 @@
       f.poskod.trim() + " " + f.bandar.trim() + ", " + f.negeri,
       f.nota.trim() ? "\nCatatan: " + f.nota.trim() : ""
     ].join("\n").trim();
-    if (document.documentElement.classList.contains("tutup")) return;
+    if (document.documentElement.classList.contains("tutup")) {
+      const pv = document.getElementById("pratonton");
+      pv.textContent = "Order ditutup sementara. Ini mesej yang akan dihantar ke WhatsApp:\n\n" + msg;
+      pv.classList.add("on"); pv.scrollIntoView({ block: "nearest" });
+      return;
+    }
     window.open(waLink(msg), "_blank", "noopener");
   });
 
